@@ -1,0 +1,52 @@
+body{
+  margin:0;
+  background: url('../imagens/cartao-fundo.png') center center no-repeat fixed;/*fundo foto*/
+  background-size: cover;/*w3c diz que funciona na shorthand mais noa e aplicavel nao funciona */
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  font-family: Arial, sans-serif;
+}
+
+.cartao{
+  background:#0f0f0f;
+  width:400px;
+  height:200px;
+  border-radius:15px;
+  text-align:center;
+  padding:25px;
+  box-shadow:0 0 25px rgba(232,92,154,0.4);/*sombra*/
+}
+
+.logo{
+  color:#E85C9A;
+  font-size:50px;
+}
+
+h1{
+  color:white;
+  font-size:18px;
+  letter-spacing:2px;
+  margin:10px 0;
+}
+
+.cargo{
+  color:#ccc;
+  margin-bottom:20px;
+}
+
+.contatos a{
+  color:#E85C9A;
+  text-decoration:none;
+  border:1px solid #E85C9A;
+  padding:6px 14px;
+  border-radius:20px;
+  margin:5px;
+  display:inline-block;
+}
+
+.contatos a:hover{
+  background:#E85C9A;
+  color:black;
+}
